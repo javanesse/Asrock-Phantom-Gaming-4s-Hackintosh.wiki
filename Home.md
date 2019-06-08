@@ -1,7 +1,7 @@
 # Asrock-Phantom-Gaming-4s-Hackintosh
 This Repo for Asrock Phantom Gaming 4s Hackintosh with intel core i7 8700 running Mojave 10.14.5
 
-![Mojave 10.4.5](/Images/System%20ScreenShoot/About%20This%20Mac%20Intel%20UHD%20630.png)
+![Mojave 10.4.5](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/System%20ScreenShoot/About%20This%20Mac%20Intel%20UHD%20630.png)
 
 Langkah membuat hackintosh Terkhusus pada komputer yang menggunakan Asrock Phantom Gaming 4s Hackintosh dengan prosesor intel core i7 8700
 
@@ -75,28 +75,28 @@ Setelah masuk bios pencet tombol F6 untuk dapart masuk ke `Advanced Mode` pada B
 Kemudian ikuti langkah seperti yang tertera pada gambar di bawah ini.
 
 #### Versi BIOS P1.2
-![Menu Utama](/Images/Asrock%20Bios%20Settings/1.jpg)
+![Menu Utama](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/1.jpg)
 
 #### Chipset Configuration
-![Chipset Configuration](/Images/Asrock%20Bios%20Settings/2.jpg)
+![Chipset Configuration](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/2.jpg)
 
 #### VT-d
-![VT-d](/Images/Asrock%20Bios%20Settings/3.jpg)
+![VT-d](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/3.jpg)
 
 #### Share Memory
-![Share Memory](/Images/Asrock%20Bios%20Settings/4.jpg)
+![Share Memory](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/4.jpg)
 
 #### USB Configuration
-![USB Configuration](/Images/Asrock%20Bios%20Settings/5.jpg)
+![USB Configuration](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/5.jpg)
 
 #### XHCI Hand-Off
-![XHCI Hand-Off](/Images/Asrock%20Bios%20Settings/6.jpg)
+![XHCI Hand-Off](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/6.jpg)
 
 #### Compability Support Module (CSM)
-![CSM](/Images/Asrock%20Bios%20Settings/7.jpg)
+![CSM](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/7.jpg)
 
 #### CSM Disabled
-![CSM Disabled](/Images/Asrock%20Bios%20Settings/8.jpg)
+![CSM Disabled](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/8.jpg)
 
 Setelah settingan ini selesai, lanjutkan save, maka kita dapat melanjutkan ke proses instalasi Mac OSX.
 
@@ -146,5 +146,5 @@ Daftar Checklist:
       - iMessage/FaceTime.
 
 ### 8. Troubleshoot dan Patching
-- [Patch Lainnya](/Catatan/README.md)
+- [Patch Lainnya](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Catatan/README.md)
 
