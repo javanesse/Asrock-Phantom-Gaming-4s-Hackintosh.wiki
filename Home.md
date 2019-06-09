@@ -75,28 +75,28 @@ Setelah masuk bios pencet tombol F6 untuk dapart masuk ke `Advanced Mode` pada B
 Kemudian ikuti langkah seperti yang tertera pada gambar di bawah ini.
 
 #### Versi BIOS P1.2
-![Menu Utama](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/1.jpg)
+![Menu Utama](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/1.jpg)
 
 #### Chipset Configuration
-![Chipset Configuration](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/2.jpg)
+![Chipset Configuration](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/2.jpg)
 
 #### VT-d
-![VT-d](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/3.jpg)
+![VT-d](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/3.jpg)
 
 #### Share Memory
-![Share Memory](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/4.jpg)
+![Share Memory](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/4.jpg)
 
 #### USB Configuration
-![USB Configuration](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/5.jpg)
+![USB Configuration](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/5.jpg)
 
 #### XHCI Hand-Off
-![XHCI Hand-Off](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/6.jpg)
+![XHCI Hand-Off](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/6.jpg)
 
 #### Compability Support Module (CSM)
-![CSM](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/7.jpg)
+![CSM](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/7.jpg)
 
 #### CSM Disabled
-![CSM Disabled](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/raw/master/Images/Asrock%20Bios%20Settings/8.jpg)
+![CSM Disabled](https://github.com/javanesse/Asrock-Phantom-Gaming-4s-Hackintosh/blob/master/Images/Asrock%20Phantom%20Gaming%204s/Bios%20Settings/8.jpg)
 
 Setelah settingan ini selesai, lanjutkan save, maka kita dapat melanjutkan ke proses instalasi Mac OSX.
 
